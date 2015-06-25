@@ -10,13 +10,21 @@ Omaha, Nebraska
   - Posters
   - Work in Progress Workshop
 
+# ASEE
+[2015 Conference Website](http://www.asee.org/conferences-and-events/conferences/annual-conference/2015/program-schedule/call-for-papers)
+[2015 Conference deadlines - Mid October] http://www.asee.org/conferences-and-events/conferences/annual-conference/2015/2015_Annual__Conference__Deadlines.pdf (2016 conference deadlines not yet published)
+Note some sub-topics may have deadlines earlier than the main conference submission deadline.
+
 # SIGSCE
-[Website](http://www.sigcse.org/)
-## Conference (2016) (unofficial)
-March 2nd-5th, 2015
+[2016 Conference](http://sigcse2016.sigcse.org/)
+## Conference (2016) 
+March 2nd-5th, 2016
 Memphis, Tennessee
-### Submissions (unofficial)
-Septemper 7th, 2015
+### Deadlines (http://sigcse2016.sigcse.org/docs/sigcse2016-cfp.pdf)
+Friday, August 28, 2015: Paper, Panel, Special Session, and Workshop submissions 
+Monday, September 28, 2015: Student Research Competition submissions
+Friday, October 23, 2015: Birds of a Feather, Demos, Lightning Talks, and Poster submissions 
+
 
 ## [Conference (2015)](http://sigcse2015.sigcse.org/index.html)
 March 4th-7th, 2015
