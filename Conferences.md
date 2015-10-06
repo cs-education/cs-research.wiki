@@ -1,3 +1,29 @@
+# Learning at scale
+[Website](http://learningatscale.acm.org/)
+## [Conference 2016](http://learningatscale.acm.org/las2016/)
+April 25-26 at the University of Edinburgh, UK.
+### [Submissions](http://learningatscale.acm.org/las2016/)
+Full papers:
+Oct 18, 2015 - submission deadline
+Dec 14, 2015 - notification of acceptance
+Jan 14, 2016 - camera-ready copy
+
+Work-in-progress and demonstration papers:
+Jan 03, 2016 - submission deadline
+Jan 31, 2016 - notification of acceptance
+Feb 14, 2016 - camera-ready copy
+
+See also LAK that will also be in Edinburgh
+
+#LAK [http://lak16.solaresearch.org/](http://lak16.solaresearch.org/)
+ 6th International Learning Analytics and Knowledge (LAK) Conference
+    31 October 2015 (HAST): Deadline for full/short papers, panel proposals, workshop proposals, tutorial proposals, demonstrations and posters (extensions will not be considered).
+    30 November 2015 (HAST): Notification of acceptance for workshop and tutorial proposals.
+    18 December 2015 (HAST): Notification of acceptance for full/short papers, panel proposals, demonstrations and posters
+    5 February 2016 (HAST): Final version of accepted papers due
+    25-29 April 2016: LAK conference
+
+
 # ICER 
 [Website](http://icer.hosting.acm.org/)
 ## [Conference (2015)](http://icer.hosting.acm.org/icer-2015/)
