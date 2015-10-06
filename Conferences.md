@@ -15,7 +15,8 @@ Feb 14, 2016 - camera-ready copy
 
 See also LAK that will also be in Edinburgh
 
-#LAK [http://lak16.solaresearch.org/](http://lak16.solaresearch.org/)
+#Learning Analytics and Knowledge 
+[Website](http://lak16.solaresearch.org/)
  6th International Learning Analytics and Knowledge (LAK) Conference
     31 October 2015 (HAST): Deadline for full/short papers, panel proposals, workshop proposals, tutorial proposals, demonstrations and posters (extensions will not be considered).
     30 November 2015 (HAST): Notification of acceptance for workshop and tutorial proposals.
