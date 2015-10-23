@@ -41,6 +41,19 @@ Omaha, Nebraska
 [2015 Conference Website](http://www.asee.org/conferences-and-events/conferences/annual-conference/2015/program-schedule/call-for-papers)
 [2015 Conference deadlines - Mid October] http://www.asee.org/conferences-and-events/conferences/annual-conference/2015/2015_Annual__Conference__Deadlines.pdf (2016 conference deadlines not yet published)
 Note some sub-topics may have deadlines earlier than the main conference submission deadline.
+Date	Activity
+September 1	Abstract Submissions Open
+October 19	Abstract Submissions Deadline
+January 5	Hotel and Conference Registration Opens
+February 1	Draft Paper Submission Deadline
+March 21	Upload Requested Revisions to Blind Draft Deadline
+April 4	Author Registration Deadline
+April 4	Accept copyright deadline
+May 2	Upload final paper - all blind indicators removed
+May 2	All bios and author information final
+May 2	Select who is presenting
+May 2	NO PAPER CHANGES ACCEPTED AFTER THIS DATE
+- See more at: http://www.asee.org/conferences-and-events/conferences/annual-conference/2016/papers-management/for-authors#sthash.Py4hfCmR.dpuf
 
 # SIGSCE
 [2016 Conference](http://sigcse2016.sigcse.org/)
